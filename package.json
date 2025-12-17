@@ -1,0 +1,18 @@
+{
+  "name": "aps-model-downloader",
+  "version": "1.0.0",
+  "description": "Autodesk APS 模型离线下载服务",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir ./dist --target node"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}

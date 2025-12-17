@@ -1,0 +1,260 @@
+{
+  "type": "manifest",
+  "hasThumbnail": "true",
+  "status": "success",
+  "progress": "complete",
+  "region": "US",
+  "urn": "dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YXBzLWJpbS12aWV3ZXItYnVja2V0LWdxdm5mZ21jYnJqd3V6YXoybDRldnd4ZTZ5eW5pemZtOXJodmRydWVpbnVhMzNwYi9Ib3VzZSttb2Rlcm4uc2tw",
+  "version": "1.0",
+  "derivatives": [
+    {
+      "name": "House modern.skp",
+      "hasThumbnail": "true",
+      "status": "success",
+      "progress": "complete",
+      "properties": {
+        "Component Tool Information": {
+          "component_build_version": "Autodesk, Inc. Autodesk Translation Framework 14.23.0.0"
+        }
+      },
+      "outputType": "svf",
+      "children": [
+        {
+          "guid": "c044680c-ab5d-4e24-bc72-8ee0c785acfc",
+          "type": "geometry",
+          "role": "3d",
+          "name": "Scene",
+          "status": "success",
+          "progress": "complete",
+          "hasThumbnail": "true",
+          "children": [
+            {
+              "guid": "314efab3-3214-4c76-9efa-0042325c8a15",
+              "type": "resource",
+              "urn": "urn:adsk.viewing:fs.file:dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YXBzLWJpbS12aWV3ZXItYnVja2V0LWdxdm5mZ21jYnJqd3V6YXoybDRldnd4ZTZ5eW5pemZtOXJodmRydWVpbnVhMzNwYi9Ib3VzZSttb2Rlcm4uc2tw/output/1/House modern.svf",
+              "role": "graphics",
+              "mime": "application/autodesk-svf"
+            },
+            {
+              "guid": "466f2839-6632-41d0-8b59-b885b9bd22d1",
+              "type": "view",
+              "role": "3d",
+              "name": "Escena1",
+              "camera": [
+                23.055667877197266,
+                -6.2203216552734375,
+                6.349517345428467,
+                12.682863235473633,
+                2.6223666667938232,
+                3.593348741531372,
+                -0.15082794427871704,
+                0.12857897579669952,
+                0.9801624417304993,
+                10000,
+                0.6108652353286743,
+                1,
+                0
+              ],
+              "status": "success"
+            },
+            {
+              "guid": "d82b9c41-1392-48d5-a565-fecdfff0fda6",
+              "type": "view",
+              "role": "3d",
+              "name": "Escena2",
+              "camera": [
+                11.454916954040527,
+                33.77035140991211,
+                7.692082405090332,
+                8.192022323608398,
+                20.72084617614746,
+                4.163825988769531,
+                -0.06154453754425049,
+                -0.24613912403583527,
+                0.9672785997390747,
+                10000,
+                0.6108652353286743,
+                1,
+                0
+              ],
+              "status": "success"
+            },
+            {
+              "guid": "cf1e262d-ec61-4a24-aaa0-ac55340a33f9",
+              "type": "view",
+              "role": "3d",
+              "name": "Escena3",
+              "camera": [
+                -19.031831741333008,
+                17.823434829711914,
+                8.788875579833984,
+                -6.236837863922119,
+                13.523345947265625,
+                5.444916725158691,
+                0.2279358059167862,
+                -0.0766037255525589,
+                0.9706581234931946,
+                10000,
+                0.6108652353286743,
+                1,
+                0
+              ],
+              "status": "success"
+            },
+            {
+              "guid": "d947ca36-47fb-40b9-91b6-3ad19308787a",
+              "type": "view",
+              "role": "3d",
+              "name": "Escena4",
+              "camera": [
+                -7.96688175201416,
+                -13.851387023925781,
+                5.052563190460205,
+                -0.8082990646362305,
+                -2.016533851623535,
+                3.6118571758270264,
+                0.05361960455775261,
+                0.0886460542678833,
+                0.9946189522743225,
+                10000,
+                0.6108652353286743,
+                1,
+                0
+              ],
+              "status": "success"
+            },
+            {
+              "guid": "359a0b4d-f850-415c-b62b-e738732cdde6",
+              "type": "view",
+              "role": "3d",
+              "name": "Escena5",
+              "camera": [
+                1.309067964553833,
+                1.3742541074752808,
+                1.8763999938964844,
+                11.721098899841309,
+                10.508042335510254,
+                0.6321309208869934,
+                0.06726251542568207,
+                0.059004973620176315,
+                0.9959890246391296,
+                10000,
+                0.6108652353286743,
+                1,
+                0
+              ],
+              "status": "success"
+            },
+            {
+              "guid": "90919531-bbd2-4bf8-9b74-b7a51056e0b1",
+              "type": "view",
+              "role": "3d",
+              "name": "Escena6",
+              "camera": [
+                2.367563009262085,
+                9.011024475097656,
+                1.8763999938964844,
+                12.693803787231445,
+                -0.21539045870304108,
+                0.6009760499000549,
+                0.06839258968830109,
+                -0.061108238995075226,
+                0.9957852363586426,
+                10000,
+                0.6108652353286743,
+                1,
+                0
+              ],
+              "status": "success"
+            },
+            {
+              "guid": "325be640-1fa0-429f-b43a-118bb440bde6",
+              "type": "view",
+              "role": "3d",
+              "name": "Escena7",
+              "camera": [
+                2.367563009262085,
+                9.011024475097656,
+                1.8763999938964844,
+                15.925667762756348,
+                11.797852516174316,
+                0.5362266898155212,
+                0.09439827501773834,
+                0.01940329000353813,
+                0.995345413684845,
+                10000,
+                0.6108652353286743,
+                1,
+                0
+              ],
+              "status": "success"
+            },
+            {
+              "guid": "8ce66853-c5c3-4366-9bc0-6feedb28dc7f",
+              "type": "view",
+              "role": "3d",
+              "name": "DefaultCamera",
+              "camera": [
+                16.32405662536621,
+                -16.22490692138672,
+                6.908583641052246,
+                10.520829200744629,
+                2.1730778217315674,
+                4.409860134124756,
+                -0.03864039108157158,
+                0.12250170111656189,
+                0.9917158484458923,
+                10000,
+                0.6108652353286743,
+                1,
+                0
+              ],
+              "status": "success"
+            },
+            {
+              "guid": "a2eea953-8962-4485-b327-18c6ff5771cb",
+              "type": "resource",
+              "urn": "urn:adsk.viewing:fs.file:dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YXBzLWJpbS12aWV3ZXItYnVja2V0LWdxdm5mZ21jYnJqd3V6YXoybDRldnd4ZTZ5eW5pemZtOXJodmRydWVpbnVhMzNwYi9Ib3VzZSttb2Rlcm4uc2tw/output/1/House modern.svf.png01_thumb_400x400.png",
+              "resolution": [
+                400,
+                400
+              ],
+              "mime": "image/png",
+              "role": "thumbnail"
+            },
+            {
+              "guid": "70950321-d3f4-415e-b339-74b89a10ee1e",
+              "type": "resource",
+              "urn": "urn:adsk.viewing:fs.file:dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YXBzLWJpbS12aWV3ZXItYnVja2V0LWdxdm5mZ21jYnJqd3V6YXoybDRldnd4ZTZ5eW5pemZtOXJodmRydWVpbnVhMzNwYi9Ib3VzZSttb2Rlcm4uc2tw/output/1/House modern.svf.png01_thumb_200x200.png",
+              "resolution": [
+                200,
+                200
+              ],
+              "mime": "image/png",
+              "role": "thumbnail"
+            },
+            {
+              "guid": "a9c02d04-d53b-4b12-916d-a8ff317b3568",
+              "type": "resource",
+              "urn": "urn:adsk.viewing:fs.file:dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YXBzLWJpbS12aWV3ZXItYnVja2V0LWdxdm5mZ21jYnJqd3V6YXoybDRldnd4ZTZ5eW5pemZtOXJodmRydWVpbnVhMzNwYi9Ib3VzZSttb2Rlcm4uc2tw/output/1/House modern.svf.png01_thumb_100x100.png",
+              "resolution": [
+                100,
+                100
+              ],
+              "mime": "image/png",
+              "role": "thumbnail"
+            }
+          ]
+        },
+        {
+          "guid": "a76a0eb7-3f38-4c40-bb13-ef7a1d926cea",
+          "type": "resource",
+          "urn": "urn:adsk.viewing:fs.file:dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YXBzLWJpbS12aWV3ZXItYnVja2V0LWdxdm5mZ21jYnJqd3V6YXoybDRldnd4ZTZ5eW5pemZtOXJodmRydWVpbnVhMzNwYi9Ib3VzZSttb2Rlcm4uc2tw/output/1/properties.db",
+          "role": "Autodesk.CloudPlatform.PropertyDatabase",
+          "mime": "application/autodesk-db",
+          "status": "success"
+        }
+      ]
+    }
+  ]
+}

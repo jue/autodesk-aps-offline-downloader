@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APS 离线模型查看器</title>
+
+    <!-- Autodesk Viewer CSS -->
+    <link
+      rel="stylesheet"
+      href="https://developer.api.autodesk.com/modelderivative/v2/viewers/7.*/style.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+          'Helvetica Neue', Arial, sans-serif;
+        background: #1a1a2e;
+        color: #eee;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      #header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 50px;
+        background: linear-gradient(135deg, #16213e 0%, #0f3460 100%);
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      #header h1 {
+        font-size: 18px;
+        font-weight: 500;
+        color: #e94560;
+      }
+
+      #header .model-name {
+        margin-left: 20px;
+        font-size: 14px;
+        color: #aaa;
+      }
+
+      #viewer-container {
+        position: absolute;
+        top: 50px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+      }
+
+      #loading {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        z-index: 100;
+      }
+
+      #loading .spinner {
+        width: 50px;
+        height: 50px;
+        border: 4px solid rgba(233, 69, 96, 0.2);
+        border-top-color: #e94560;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 20px;
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      #loading p {
+        font-size: 14px;
+        color: #888;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      #error {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        background: rgba(233, 69, 96, 0.1);
+        border: 1px solid #e94560;
+        padding: 30px 40px;
+        border-radius: 8px;
+      }
+
+      #error h2 {
+        color: #e94560;
+        margin-bottom: 10px;
+      }
+
+      #error p {
+        color: #aaa;
+        margin-bottom: 5px;
+      }
+
+      #error code {
+        display: block;
+        background: rgba(0, 0, 0, 0.3);
+        padding: 10px;
+        margin-top: 15px;
+        border-radius: 4px;
+        font-size: 12px;
+        color: #e94560;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="header">
+      <h1>🏠 APS 离线查看器</h1>
+      <span class="model-name">House modern.skp</span>
+    </div>
+
+    <div id="viewer-container">
+      <div id="loading">
+        <div class="spinner"></div>
+        <p>正在加载模型...</p>
+      </div>
+
+      <div id="error" class="hidden">
+        <h2>⚠️ 加载失败</h2>
+        <p>请确保使用 HTTP 服务器访问此页面</p>
+        <p>不能直接通过 file:// 协议打开</p>
+        <code>cd downloads && python3 -m http.server 8080</code>
+      </div>
+    </div>
+
+    <!-- Autodesk Viewer JS -->
+    <script src="https://developer.api.autodesk.com/modelderivative/v2/viewers/7.*/viewer3D.min.js"></script>
+
+    <script>
+      // 模型文件路径（相对于此 HTML 文件）
+      const MODEL_PATH = './output/1/House modern.svf'
+
+      let viewer = null
+
+      /**
+       * 初始化 Autodesk Viewer
+       */
+      function initViewer() {
+        const options = {
+          env: 'Local',
+          useADP: false
+        }
+
+        Autodesk.Viewing.Initializer(options, () => {
+          const viewerDiv = document.getElementById('viewer-container')
+
+          viewer = new Autodesk.Viewing.GuiViewer3D(viewerDiv, {
+            extensions: ['Autodesk.DocumentBrowser'],
+            theme: 'dark-theme'
+          })
+
+          viewer.start()
+          loadModel()
+        })
+      }
+
+      /**
+       * 加载本地 SVF 模型
+       */
+      function loadModel() {
+        viewer.loadModel(MODEL_PATH, {}, onLoadSuccess, onLoadError)
+      }
+
+      /**
+       * 模型加载成功
+       */
+      function onLoadSuccess(model) {
+        console.log('✅ 模型加载成功:', model)
+        document.getElementById('loading').classList.add('hidden')
+
+        // 自适应视图
+        viewer.fitToView()
+
+        // 设置背景颜色
+        viewer.setBackgroundColor(26, 26, 46, 26, 26, 46)
+      }
+
+      /**
+       * 模型加载失败
+       */
+      function onLoadError(errorCode, errorMessage) {
+        console.error('❌ 模型加载失败:', errorCode, errorMessage)
+        document.getElementById('loading').classList.add('hidden')
+        document.getElementById('error').classList.remove('hidden')
+      }
+
+      // 页面加载完成后初始化
+      document.addEventListener('DOMContentLoaded', () => {
+        // 检查是否通过 file:// 协议访问
+        if (window.location.protocol === 'file:') {
+          document.getElementById('loading').classList.add('hidden')
+          document.getElementById('error').classList.remove('hidden')
+          return
+        }
+
+        initViewer()
+      })
+    </script>
+  </body>
+</html>
